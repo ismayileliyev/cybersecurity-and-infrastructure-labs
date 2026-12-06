@@ -10,4 +10,4 @@ Technical implementation report covering baseline administration, access control
 - **Shell Standardization:** Built repeatable environment configurations (`.bashrc`) and automated reporting pipelines via I/O redirection.
 
 ## Full Report
-📄 [View Technical Implementation Report (PDF)](./Linux_Infrastructure_Hardening_and_Log_Analysis_Report.pdf)
+📄 [View Technical Implementation Report (PDF)](./Technical_Implementation_Report_Server_Provisioning_and_Automation.pdf)
